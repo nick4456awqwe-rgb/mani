@@ -1,0 +1,4 @@
+BOT_TOKEN = '8555593528:AAGpDfOIerkTYPZxDi9BTFh0caZ7ouOSEvI'
+CHANNEL_ID = -1003770880833
+CHANNEL_LINK = 'https://t.me/shipentn'
+DB_PATH = "manicure.db"
